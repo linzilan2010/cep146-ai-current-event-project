@@ -111,3 +111,21 @@ reviewing, testing, and approving AI-generated code.
 ## Contributor
 
 ZiLan Lin - Task 3: AI Coding Agent Demonstration
+
+## Demonstration Evidence
+
+### AI Prompt and Bug Analysis
+
+![AI Analysis](../media-assets/demo/01-ai-analysis.png.png)
+
+Claude analyzed the original C program, compiled it,
+and identified the integer division bug.
+
+### AI Code Fix and Testing
+
+![AI Fix and Testing](../media-assets/demo/02-ai-fix-and-testing.png.png)
+
+Claude corrected the bug and verified that the
+output changed from 86.00 to 86.75.
+
+
