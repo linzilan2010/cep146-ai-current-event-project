@@ -9,3 +9,7 @@
 - Prompt injection and agentic exposure: If Claude is connected to files, browswers or APIs, external forces like viruses or malwae could trick the AI in leaking data or running not intended commands.
 - Cybersecurity concerns: As advanced continue begin to improve at math and code, AI potentially could be misuesed to uncover software or cyrptographic vulnerablilities.
 ##Limitations
+- Usage caps and not set cost. There are paid and free plans that enforce message or tokon limits that fill very quickly during heavy usage amounts of code or long document sessions.
+- Session boundaries and setup issues: Keeping up a consistent style or context across many different projects usually needs manual project files, overusing your prompts again and again or very careful configuration.
+- Over refuslas from strict guardrails: Claude priotizes safety, its real time filteres can occasionally block request like things involving sensitive keyowrds, edge case topics and security testing.
+- Claude requires human verification: It cant and shouldnt be trusted to reliably act alone on high stakes legal, medical, financial or production code decisions without a qualified human overlooking the output.
