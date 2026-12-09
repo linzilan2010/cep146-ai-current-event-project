@@ -13,3 +13,8 @@
 - Session boundaries and setup issues: Keeping up a consistent style or context across many different projects usually needs manual project files, overusing your prompts again and again or very careful configuration.
 - Over refuslas from strict guardrails: Claude priotizes safety, its real time filteres can occasionally block request like things involving sensitive keyowrds, edge case topics and security testing.
 - Claude requires human verification: It cant and shouldnt be trusted to reliably act alone on high stakes legal, medical, financial or production code decisions without a qualified human overlooking the output.
+
+### References: 
+https://www.anthropic.com/constitution
+https://www.anthropic.com/research/constitutional-ai-harmlessness-from-ai-feedback
+https://platform.claude.com/docs/en/build-with-claude/context-windows
