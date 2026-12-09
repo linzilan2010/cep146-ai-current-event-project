@@ -1,5 +1,21 @@
-# cep146-ai-current-event-project
-CEP146 Group Project – Artificial Intelligence Current Event Research, Presentation, AI Evaluation, and Reflection.
+# The Rise of AI Coding Agents:
+# How Claude Code Is Transforming Software Development
+
+CEP146 Group Project – Artificial Intelligence Current
+Event Research, Presentation, AI Evaluation, and Reflection.
+
+## Project Overview
+
+This project explores the rise of AI coding agents,
+with a focus on Claude Code developed by Anthropic.
+
+We investigate how AI coding agents assist software
+developers with code analysis, debugging, testing,
+and software development workflows.
+
+Our project also examines the benefits, risks,
+limitations, and future impact of AI coding agents
+on the software development industry.
 
 ## Team Members
 
@@ -10,6 +26,66 @@ CEP146 Group Project – Artificial Intelligence Current Event Research, Present
 | ZiLan Lin | 015350150 | Claude Code Demonstration |
 | ZO | 128455268 | Benefits, Risks, and Limitations |
 | Kyle | TBD | Future Impact and Discussion Question |
+
+## Project Objectives
+
+- Investigate a current event involving AI coding agents.
+- Explain how Claude Code assists software developers.
+- Demonstrate AI-assisted debugging and testing.
+- Examine the benefits, risks, and limitations of AI.
+- Discuss the future role of software developers.
+- Evaluate our presentation using two AI models.
+
+## Key Research Findings
+
+Our preliminary findings include:
+
+- AI coding agents can assist with code analysis,
+  debugging, and testing.
+- AI tools can help automate repetitive programming tasks.
+- AI-generated code still requires human review.
+- Successful compilation does not guarantee that
+  a program is logically correct.
+- Developers remain responsible for verifying
+  AI-generated solutions.
+
+Additional research findings will be added after
+all team members complete their research.
+
+## AI Coding Agent Demonstration
+
+Our practical demonstration uses a C program
+that calculates the average of four student scores.
+
+The original program contains an integer division
+bug that produces an incorrect result.
+
+Claude was used to analyze the program, identify
+the bug, generate a correction, and test the result.
+
+### Demonstration Results
+
+| Version | Output |
+| --- | --- |
+| Original program | 86.00 |
+| AI-corrected program | 86.75 |
+| Expected result | 86.75 |
+
+### Code Comparison
+
+Original code:
+
+    return sum / size;
+
+Corrected code:
+
+    return (double)sum / size;
+
+The demonstration shows how AI can assist
+developers throughout the debugging process.
+
+The demonstration files are currently awaiting
+review and merge in Pull Request #9.
 
 ## Presentation Plan
 
@@ -22,3 +98,88 @@ CEP146 Group Project – Artificial Intelligence Current Event Research, Present
 | Kyle | Future Impact and Discussion Question | 35 seconds |
 
 **Total Presentation Time: 2 minutes 50 seconds**
+
+## Discussion Question
+
+If AI coding agents can write, debug, and test
+software, what skills will future software
+developers need to remain valuable?
+
+## Presentation Video
+
+Public YouTube Video: TBD
+
+The video link will be added after recording
+and uploading the final team presentation.
+
+## AI Evaluation
+
+Our final presentation will be evaluated using
+two AI models.
+
+| Evaluation | Status |
+| --- | --- |
+| AI Model 1 | Pending |
+| AI Model 2 | Pending |
+| Evaluation Comparison | Pending |
+
+The original prompts and AI responses will be
+saved in the ai-evaluation directory.
+
+## Reflection
+
+Our final reflection will discuss:
+
+- AI-generated presentation evaluations.
+- Comparison of the two AI models.
+- Agreement and disagreement with AI feedback.
+- Improvements based on the feedback.
+- The effectiveness of AI-assisted research.
+- Lessons learned throughout the project.
+
+Reflection document: Pending
+
+## Research Sources
+
+See [SOURCES.md](SOURCES.md) for research
+references and demonstration evidence.
+
+## GitHub Collaboration
+
+Our team follows a collaborative GitHub workflow:
+
+1. Create an Issue for each assigned task.
+2. Create a separate working branch.
+3. Complete the assigned research or development task.
+4. Commit changes with meaningful messages.
+5. Create a Pull Request.
+6. Request a review from team members.
+7. Merge after approval.
+8. Close the associated Issue.
+
+GitHub Discussions are used for team communication,
+project updates, and peer engagement.
+
+## AI Usage Disclosure
+
+AI tools are used to support research, code analysis,
+debugging, testing, and documentation.
+
+All team members are responsible for reviewing
+AI-generated content and verifying its accuracy.
+
+## Project Status
+
+- [x] Project topic selected
+- [x] GitHub repository created
+- [x] Team roles assigned
+- [x] Individual task issues created
+- [x] AI debugging demonstration completed
+- [ ] All research tasks completed
+- [ ] All pull requests reviewed and merged
+- [ ] Research sources finalized
+- [ ] Presentation video recorded and uploaded
+- [ ] Two AI evaluations completed
+- [ ] Final reflection completed
+- [ ] Peer discussion response completed
+- [ ] Final project submitted
