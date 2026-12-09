@@ -8,7 +8,7 @@ CEP146 Group Project – Artificial Intelligence Current Event Research, Present
 | Sino | TBD | Introduction and Current Event |
 | Michael | TBD | How AI Coding Agents Work |
 | ZiLan Lin | 015350150 | Claude Code Demonstration |
-| ZO | TBD | Benefits, Risks, and Limitations |
+| ZO | 128455268 | Benefits, Risks, and Limitations |
 | Kyle | TBD | Future Impact and Discussion Question |
 
 ## Presentation Plan
