@@ -1,0 +1,11 @@
+##Benefits
+- There is a Lare context window and deep analysis: Claude AI could process massive inputs in a single session to summarize, synthesize and answer detailed questions
+- Strong writing and coding quality: Claude is best at structured prose, nuanced tone matching, software development, debugging nad explaining complex technical concepts very clearly.
+- Claude has a built in safety alignment: the way it was trained was by using Anthropic Constitutional AI framework which causes claude to follow very clear ethical principles, reduce toxic outputs and support humans oversight.
+-Claude has interactive workspaces and tools: Claude has a load of agentic tools like Claude code to speed up multi step workflows.
+##Risk 
+-A risk of Claude is its overconfidence and hallucinations: similar to all llms, Claude can still fabricate facts or give wrong statistics.
+- Data privacy and "Shadow AI": Pasting confidential files, or even personal data risk intellectual property leakage and compliance gaps.
+- Prompt injection and agentic exposure: If Claude is connected to files, browswers or APIs, external forces like viruses or malwae could trick the AI in leaking data or running not intended commands.
+- 
+##Limitations
