@@ -1,0 +1,20 @@
+The claude ai coding agent does 4 major things. It creates a loop that keeps loppong till the task is done.
+It uses an action interface which allows the ai coding agent to do complex things
+It runs a permsion and safety security clearance before each task can be excuted
+It makes usre the memory doesnt crash the server due to multi users using it simutamlse
+
+The loop going in details on what it does:  Claude inspects the project, realds the files and makes codes.
+After finding what it is needed it generates tools to edit files that is needed or runs the terminal.
+It starts to test and check for errors, test failures, results and check if it anything broke the required task that the loop runs on.
+Once everything is done it gives out the answer and gives the user full control.
+
+The action interface starts the file system and starts searching for reading files, listing directories, partern matching codebases and more
+TThen begins the shell exuctions by running bash or terminal commands to exucut test sites or buld scripts
+It inspects diffs, checks branches,  stags and commits
+ it connects to external databeases, issues trackers and more
+
+The permisson and safety clearance makes sure the task is safe, runs automatically and causes no problems
+It also changes operations makes external network requests, prompt user for prove of autority and pause results
+
+When dealing with the memory it starts by summarizing or deleting old messages when the memory is full. It help preserve key codes and does not make the system malfunction
+it can make its own segements to run various tasks at once and make md files to have its own commands, rules and notes
