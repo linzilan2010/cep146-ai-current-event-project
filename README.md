@@ -21,7 +21,7 @@ on the software development industry.
 
 | Name | Student Number | Responsibility |
 | --- | --- | --- |
-| Sino | TBD | Introduction and Current Event |
+| Hyeonjin | 114500267 | Introduction and Current Event |
 | Michael | TBD | How AI Coding Agents Work |
 | ZiLan Lin | 015350150 | Claude Code Demonstration |
 | ZO | 128455268 | Benefits, Risks, and Limitations |
@@ -91,7 +91,7 @@ review and merge in Pull Request #9.
 
 | Member | Section | Speaking Time |
 | --- | --- | --- |
-| Sino | Introduction and Current Event | 30 seconds |
+| Hyeonjin | Introduction and Current Event | 30 seconds |
 | Michael | How AI Coding Agents Work | 30 seconds |
 | ZiLan Lin | Claude Code Demonstration | 40 seconds |
 | ZO | Benefits, Risks, and Limitations | 35 seconds |
