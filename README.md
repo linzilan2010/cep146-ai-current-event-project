@@ -21,7 +21,7 @@ on the software development industry.
 | Name | Student Number | Responsibility |
 | --- | --- | --- |
 | Hyeonjin | 114500267 | Introduction and Current Event |
-| Michael | TBD | How AI Coding Agents Work |
+| Michael | 1427480250 | How AI Coding Agents Work |
 | ZiLan Lin | 015350150 | Claude Code Demonstration |
 | ZO | 128455268 | Benefits, Risks, and Limitations |
 | Kyle | TBD | Future Impact and Discussion Question |
