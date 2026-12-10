@@ -28,9 +28,41 @@ Contributor: Michael
 - Anthropic. Claude Code Overview.
   https://code.claude.com/docs/en/overview
 
+  Supports:
+  - AI coding agent capabilities
+  - File operations and Git integration
+  - External tool integration through MCP
+  - Subagents and parallel tasks
+
+- Anthropic. How Claude Code Works.
+  https://code.claude.com/docs/en/how-claude-code-works
+
+  Supports:
+  - Agentic loop
+  - Action interface and tool calling
+  - Permission and safety controls
+  - Context and memory management
+  - Context compaction
+
+- Anthropic. Settings Files and Precedence.
+  https://code.claude.com/docs/en/settings
+
+  Supports:
+  - Permission configuration
+  - Tool access restrictions
+  - User authorization
+
+- Anthropic. Use Claude Code in the Cloud.
+  https://code.claude.com/docs/en/claude-code-on-the-web
+
+  Supports:
+  - Cloud execution environments
+  - Context management
+  - Subagents and parallel workflows
+
 ### Additional Sources
 
-- Pending team member contributions.
+- No additional sources provided yet.
 
 ## 3. AI Coding Agent Demonstration
 
