@@ -1,5 +1,4 @@
-# The Rise of AI Coding Agents:
-# How Claude Code Is Transforming Software Development
+# The Rise of AI Coding Agents: How Claude Code Is Transforming Software Development
 
 CEP146 Group Project – Artificial Intelligence Current
 Event Research, Presentation, AI Evaluation, and Reflection.
@@ -38,19 +37,31 @@ on the software development industry.
 
 ## Key Research Findings
 
-Our preliminary findings include:
+Our research findings include:
 
-- AI coding agents can assist with code analysis,
-  debugging, and testing.
-- AI tools can help automate repetitive programming tasks.
-- AI-generated code still requires human review.
+- Anthropic's June 2026 study analyzed approximately
+  400,000 Claude Code sessions.
+- Developers typically decide what to do, while AI
+  coding agents assist with how to implement tasks.
+- Claude Code uses an agentic loop to analyze files,
+  modify code, execute commands, and test results.
+- AI coding agents can improve development efficiency
+  and automate repetitive programming tasks.
+- Large context windows help AI understand complex
+  codebases and technical information.
+- AI coding agents introduce risks related to
+  hallucinations, data privacy, and prompt injection.
 - Successful compilation does not guarantee that
   a program is logically correct.
-- Developers remain responsible for verifying
-  AI-generated solutions.
+- Developers remain responsible for reviewing,
+  testing, and verifying AI-generated solutions.
 
-Additional research findings will be added after
-all team members complete their research.
+  ### Demonstration Files
+
+- [Original C Program](code-demos/buggy-code.c)
+- [Corrected C Program](code-demos/fixed-code.c)
+- [Demonstration Research Notes](research-notes/claude-code-demo.md)
+- [Demonstration Screenshots](media-assets/demo/)
 
 ## AI Coding Agent Demonstration
 
