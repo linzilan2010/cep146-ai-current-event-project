@@ -17,7 +17,7 @@ Contributor: Sino
 
 ### Sources
 
-- Pending team member contributions.
+- Anthropic. (2026, June 16). [Agentic coding and persistent returns to expertise](https://www.anthropic.com/research/claude-code-expertise). This study analyzed about 400,000 Claude Code sessions.
 
 ## 2. How AI Coding Agents Work
 
