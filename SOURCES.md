@@ -108,10 +108,61 @@ and merge.
 
 Contributor: ZO
 
-### Sources
+### Official Documentation and Research
 
-- Pending team member contributions.
+- Anthropic. Claude's Constitution.
+  https://www.anthropic.com/constitution
 
+  Supports:
+  - AI safety principles
+  - Responsible AI behaviour
+  - Ethical guidelines
+  - Human oversight
+
+- Anthropic. (2022). Constitutional AI: Harmlessness from AI Feedback.
+  https://www.anthropic.com/research/constitutional-ai-harmlessness-from-ai-feedback
+
+  Supports:
+  - Constitutional AI training framework
+  - AI safety alignment
+  - Reduction of harmful outputs
+
+- Anthropic. Context Windows.
+  https://platform.claude.com/docs/en/build-with-claude/context-windows
+
+  Supports:
+  - Large context windows
+  - Processing large amounts of information
+  - Context management
+  - Token and context limitations
+
+### Research Topics
+
+**Benefits**
+
+- Large context window and deep analysis
+- Writing, coding, and debugging capabilities
+- Built-in safety alignment
+- Agentic tools and automated workflows
+
+**Risks**
+
+- Hallucinations and inaccurate outputs
+- Data privacy and Shadow AI
+- Prompt injection and agentic exposure
+- Cybersecurity concerns
+
+**Limitations**
+
+- Usage limits and costs
+- Session boundaries and configuration
+- Strict safety guardrails
+- Requirement for human verification
+
+### Source Verification Status
+
+- Three research sources provided by the contributor.
+- Additional sources are needed to support claims related to data privacy, prompt injection, cybersecurity, and usage limits.
 ## 5. Future Impact and Discussion Question
 
 Contributor: Kyle
