@@ -13,11 +13,26 @@ used in our AI Current Event Project.
 
 ## 1. Introduction and Current Event
 
-Contributor: Sino
+Contributor: Sino (Hyeonjin)
 
-### Sources
+### Official Research
 
-- Anthropic. (2026, June 16). [Agentic coding and persistent returns to expertise](https://www.anthropic.com/research/claude-code-expertise). This study analyzed about 400,000 Claude Code sessions.
+- Anthropic. (2026, June 16). Agentic Coding and Persistent Returns to Expertise.
+  https://www.anthropic.com/research/claude-code-expertise
+
+  Supports:
+  - Analysis of approximately 400,000 Claude Code sessions
+  - Research period from October 2025 to April 2026
+  - Human decision-making and AI-assisted implementation
+  - Changing roles of software developers
+  - Importance of human oversight and result verification
+
+### Key Research Findings
+
+- Developers typically decide what tasks need to be completed.
+- Claude makes many decisions about how to implement those tasks.
+- Developers remain responsible for defining problems and verifying results.
+- AI coding agents can assist with implementation while maintaining human oversight.
 
 ## 2. How AI Coding Agents Work
 
