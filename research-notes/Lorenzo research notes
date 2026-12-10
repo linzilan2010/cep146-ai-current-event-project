@@ -1,0 +1,39 @@
+##Benefits
+- There is a Lare context window and deep analysis: Claude AI could process massive inputs in a single session to summarize, synthesize and answer detailed questions
+- Strong writing and coding quality: Claude is best at structured prose, nuanced tone matching, software development, debugging nad explaining complex technical concepts very clearly.
+- Claude has a built in safety alignment: the way it was trained was by using Anthropic Constitutional AI framework which causes claude to follow very clear ethical principles, reduce toxic outputs and support humans oversight.
+-Claude has interactive workspaces and tools: Claude has a load of agentic tools like Claude code to speed up multi step workflows.
+##Risk 
+-A risk of Claude is its overconfidence and hallucinations: similar to all llms, Claude can still fabricate facts or give wrong statistics.
+- Data privacy and "Shadow AI": Pasting confidential files, or even personal data risk intellectual property leakage and compliance gaps.
+- Prompt injection and agentic exposure: If Claude is connected to files, browswers or APIs, external forces like viruses or malwae could trick the AI in leaking data or running not intended commands.
+- Cybersecurity concerns: As advanced continue begin to improve at math and code, AI potentially could be misuesed to uncover software or cyrptographic vulnerablilities.
+##Limitations
+- Usage caps and not set cost. There are paid and free plans that enforce message or tokon limits that fill very quickly during heavy usage amounts of code or long document sessions.
+- Session boundaries and setup issues: Keeping up a consistent style or context across many different projects usually needs manual project files, overusing your prompts again and again or very careful configuration.
+- Over refuslas from strict guardrails: Claude priotizes safety, its real time filteres can occasionally block request like things involving sensitive keyowrds, edge case topics and security testing.
+- Claude requires human verification: It cant and shouldnt be trusted to reliably act alone on high stakes legal, medical, financial or production code decisions without a qualified human overlooking the output.
+
+
+PROMPT TO MAKE POWERPOINT: can you make me a quick powerpoint addressing my notes about Claude AI?
+##Benefits
+- There is a Lare context window and deep analysis: Claude AI could process massive inputs in a single session to summarize, synthesize and answer detailed questions
+- Strong writing and coding quality: Claude is best at structured prose, nuanced tone matching, software development, debugging nad explaining complex technical concepts very clearly.
+- Claude has a built in safety alignment: the way it was trained was by using Anthropic Constitutional AI framework which causes claude to follow very clear ethical principles, reduce toxic outputs and support humans oversight.
+-Claude has interactive workspaces and tools: Claude has a load of agentic tools like Claude code to speed up multi step workflows.
+##Risk 
+-A risk of Claude is its overconfidence and hallucinations: similar to all llms, Claude can still fabricate facts or give wrong statistics.
+- Data privacy and "Shadow AI": Pasting confidential files, or even personal data risk intellectual property leakage and compliance gaps.
+- Prompt injection and agentic exposure: If Claude is connected to files, browswers or APIs, external forces like viruses or malwae could trick the AI in leaking data or running not intended commands.
+- Cybersecurity concerns: As advanced continue begin to improve at math and code, AI potentially could be misuesed to uncover software or cyrptographic vulnerablilities.
+##Limitations
+- Usage caps and not set cost. There are paid and free plans that enforce message or tokon limits that fill very quickly during heavy usage amounts of code or long document sessions.
+- Session boundaries and setup issues: Keeping up a consistent style or context across many different projects usually needs manual project files, overusing your prompts again and again or very careful configuration.
+- Over refuslas from strict guardrails: Claude priotizes safety, its real time filteres can occasionally block request like things involving sensitive keyowrds, edge case topics and security testing.
+- Claude requires human verification: It cant and shouldnt be trusted to reliably act alone on high stakes legal, medical, financial or production code decisions without a qualified human overlooking the output.
+
+^ ALSO CODE EXAMPLE
+### References: 
+https://www.anthropic.com/constitution
+https://www.anthropic.com/research/constitutional-ai-harmlessness-from-ai-feedback
+https://platform.claude.com/docs/en/build-with-claude/context-windows
