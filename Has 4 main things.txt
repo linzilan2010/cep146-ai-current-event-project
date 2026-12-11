@@ -1,0 +1,12 @@
+Has 4 main things
+
+loop - loops and fixes till the work is done
+
+memory - removes old messages or summarizes old messages for new ones. segments branches to give users a chance to give tasks
+
+interface - uses to tool to fix and reboot problems in the shadows of your work they work well with the loop
+
+safety - makes sure there is no malicious task that passes the ai systems and makes sure the work his what the user asks
+
+
+
