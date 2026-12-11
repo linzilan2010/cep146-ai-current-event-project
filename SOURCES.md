@@ -178,13 +178,34 @@ Contributor: ZO
 
 - Three research sources provided by the contributor.
 - Additional sources are needed to support claims related to data privacy, prompt injection, cybersecurity, and usage limits.
+
 ## 5. Future Impact and Discussion Question
 
-Contributor: Kyle
+**Researcher:** Kyle
 
 ### Sources
 
-- Pending source verification and PR review.
+1. Noahpinion - A Conversation with Claude
+
+   https://www.noahpinion.blog/p/a-conversation-with-claude
+
+2. Anthropic - Claude Personal Guidance Research
+
+   https://www.anthropic.com/research/claude-personal-guidance
+
+3. Associated Press - Anthropic and AI Model
+   Self-Improvement
+
+   https://apnews.com/article/anthropic-claude-ai-model-self-improvement-4d3a7430f57cbc7c39e1c5f2b7d7e132
+
+### Research Focus
+
+- Future of AI-assisted software development
+- Impact on software engineering jobs
+- Changing developer responsibilities
+- Autonomous AI agents
+- Cybersecurity and safety
+- Responsible AI use and human oversight
 
 ## 6. Source Verification Guidelines
 
