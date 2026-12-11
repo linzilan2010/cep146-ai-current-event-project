@@ -24,7 +24,7 @@ on the software development industry.
 | Michael | 1427480250 | How AI Coding Agents Work |
 | ZiLan Lin | 015350150 | Claude Code Demonstration |
 | ZO | 128455268 | Benefits, Risks, and Limitations |
-| Kyle | TBD | Future Impact and Discussion Question |
+| Kyle | 102029261 | Future Impact and Discussion Question |
 
 ## Project Objectives
 
