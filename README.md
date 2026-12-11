@@ -110,11 +110,16 @@ review and merge in Pull Request #9.
 
 **Total Presentation Time: 2 minutes 50 seconds**
 
-## Discussion Question
+## Final Discussion Question
 
-If AI coding agents can write, debug, and test
+**If AI coding agents can write, debug, and test
 software, what skills will future software
-developers need to remain valuable?
+developers need to remain valuable?**
+
+We invite other groups to share their opinions
+and discuss this question with our team.
+
+[Join the GitHub Discussion](https://github.com/linzilan2010/cep146-ai-current-event-project/discussions)
 
 ## Presentation Video
 
@@ -186,11 +191,13 @@ AI-generated content and verifying its accuracy.
 - [x] Team roles assigned
 - [x] Individual task issues created
 - [x] AI debugging demonstration completed
+- [x] Main branch protection configured
+- [x] Final discussion question published and pinned
+- [x] Peer discussion response completed
 - [ ] All research tasks completed
 - [ ] All pull requests reviewed and merged
 - [ ] Research sources finalized
 - [ ] Presentation video recorded and uploaded
 - [ ] Two AI evaluations completed
 - [ ] Final reflection completed
-- [ ] Peer discussion response completed
 - [ ] Final project submitted
