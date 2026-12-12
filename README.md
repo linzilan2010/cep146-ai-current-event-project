@@ -123,12 +123,31 @@ and discuss this question with our team.
 
 ## AI Evaluation
 
+Our project was evaluated by ChatGPT and Claude.
+
+### Initial Evaluations
+
 - [ChatGPT Initial Evaluation](ai-evaluation/ai-model-1.md)
 - [Claude Initial Evaluation](ai-evaluation/ai-model-2.md)
 
+### Final Evaluations
+
+- [ChatGPT Final Evaluation](ai-evaluation/chatgpt-final-evaluation.md)
+- [Claude Final Evaluation](ai-evaluation/claude-final-evaluation.md)
+
+### Evaluation Results
+
+| AI Model | Initial Score | Final Score |
+| --- | ---: | ---: |
+| ChatGPT | 56/100 | 90/100 |
+| Claude | 53/100 | 79/100 |
+
+These AI-generated scores are not official instructor grades.
+
 ## Project Reflection
 
-[View Our Project Reflection](reflection.md)
+- [View Our Project Reflection](reflection.md)
+
 ## Presentation Video
 
 [Watch Our Claude Code Presentation on YouTube](https://youtu.be/5BEM7bfgjs0)
