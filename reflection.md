@@ -63,6 +63,39 @@ We would also use independent research sources.
 We would not change our main topic or coding demonstration
 because both AI models identified them as strengths.
 
+### A6. Final AI Reevaluation
+
+After completing both AI evaluation records and the
+project reflection, we asked both AI models to
+reevaluate our project.
+
+| AI Model | Initial Score | Final Score | Improvement |
+| --- | ---: | ---: | ---: |
+| ChatGPT | 56/100 | 90/100 | +34 |
+| Claude | 53/100 | 79/100 | +26 |
+
+Both AI models increased their scores after reviewing
+the completed evaluation records and reflection.
+
+However, their final scores differed by 11 points.
+Claude was more critical of research accuracy,
+GitHub collaboration, and reflection quality.
+
+ChatGPT initially gave an intermediate score of 59/100
+because it could not access the completed documents.
+After directly reviewing the files, it revised its
+score to 90/100.
+
+Neither AI model could independently verify the
+complete presentation video.
+
+This experience demonstrates that AI evaluations
+depend on accessible evidence, interpretation of
+grading criteria, and individual model judgment.
+
+AI feedback is useful for identifying improvements,
+but it should not replace human judgment or the
+instructor's final assessment.
 ---
 
 ## Part B — AI Research Assistance Reflection
