@@ -55,7 +55,6 @@ Our research findings include:
   a program is logically correct.
 - Developers remain responsible for reviewing,
   testing, and verifying AI-generated solutions.
-
   ### Demonstration Files
 
 - [Original C Program](code-demos/buggy-code.c)
@@ -86,17 +85,18 @@ the bug, generate a correction, and test the result.
 
 Original code:
 
-    return sum / size;
+```c
+return sum / size;
+```
 
 Corrected code:
 
-    return (double)sum / size;
+```c
+return (double)sum / size;
+```
 
 The demonstration shows how AI can assist
 developers throughout the debugging process.
-
-The demonstration files are currently awaiting
-review and merge in Pull Request #9.
 
 ## Presentation Plan
 
@@ -108,7 +108,7 @@ review and merge in Pull Request #9.
 | ZO | Benefits, Risks, and Limitations | 35 seconds |
 | Kyle | Future Impact and Discussion Question | 35 seconds |
 
-**Total Presentation Time: 2 minutes 50 seconds**
+**Total Presentation Time: 2 minutes 58 seconds**
 
 ## Final Discussion Question
 
@@ -152,32 +152,6 @@ These AI-generated scores are not official instructor grades.
 
 [Watch Our Claude Code Presentation on YouTube](https://youtu.be/5BEM7bfgjs0)
 
-## AI Evaluation
-
-Our final presentation will be evaluated using
-two AI models.
-
-| Evaluation | Status |
-| --- | --- |
-| AI Model 1 | Pending |
-| AI Model 2 | Pending |
-| Evaluation Comparison | Pending |
-
-The original prompts and AI responses will be
-saved in the ai-evaluation directory.
-
-## Reflection
-
-Our final reflection will discuss:
-
-- AI-generated presentation evaluations.
-- Comparison of the two AI models.
-- Agreement and disagreement with AI feedback.
-- Improvements based on the feedback.
-- The effectiveness of AI-assisted research.
-- Lessons learned throughout the project.
-
-Reflection document: Pending
 
 ## Research Sources
 
