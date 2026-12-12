@@ -123,10 +123,7 @@ and discuss this question with our team.
 
 ## Presentation Video
 
-Public YouTube Video: TBD
-
-The video link will be added after recording
-and uploading the final team presentation.
+[Watch Our Claude Code Presentation on YouTube](https://youtu.be/5BEM7bfgjs0)
 
 ## AI Evaluation
 
