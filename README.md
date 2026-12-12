@@ -121,6 +121,14 @@ and discuss this question with our team.
 
 [Join the GitHub Discussion](https://github.com/linzilan2010/cep146-ai-current-event-project/discussions)
 
+## AI Evaluation
+
+- [ChatGPT Initial Evaluation](ai-evaluation/ai-model-1.md)
+- [Claude Initial Evaluation](ai-evaluation/ai-model-2.md)
+
+## Project Reflection
+
+[View Our Project Reflection](reflection.md)
 ## Presentation Video
 
 Public YouTube Video: TBD
