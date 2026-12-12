@@ -121,6 +121,14 @@ and discuss this question with our team.
 
 [Join the GitHub Discussion](https://github.com/linzilan2010/cep146-ai-current-event-project/discussions)
 
+## AI Evaluation
+
+- [ChatGPT Initial Evaluation](ai-evaluation/ai-model-1.md)
+- [Claude Initial Evaluation](ai-evaluation/ai-model-2.md)
+
+## Project Reflection
+
+[View Our Project Reflection](reflection.md)
 ## Presentation Video
 
 [Watch Our Claude Code Presentation on YouTube](https://youtu.be/5BEM7bfgjs0)
@@ -159,42 +167,15 @@ references and demonstration evidence.
 
 ## GitHub Collaboration
 
-Our team follows a collaborative GitHub workflow:
-
-1. Create an Issue for each assigned task.
-2. Create a separate working branch.
-3. Complete the assigned research or development task.
-4. Commit changes with meaningful messages.
-5. Create a Pull Request.
-6. Request a review from team members.
-7. Merge after approval.
-8. Close the associated Issue.
-
-GitHub Discussions are used for team communication,
-project updates, and peer engagement.
+Our team used GitHub Issues, Branches, Pull Requests,
+Code Reviews, and Discussions to manage tasks,
+collaborate, and track project progress.
 
 ## AI Usage Disclosure
 
-AI tools are used to support research, code analysis,
-debugging, testing, and documentation.
+We used ChatGPT and Claude to support research,
+code analysis, debugging, documentation,
+and project evaluation.
 
 All team members are responsible for reviewing
 AI-generated content and verifying its accuracy.
-
-## Project Status
-
-- [x] Project topic selected
-- [x] GitHub repository created
-- [x] Team roles assigned
-- [x] Individual task issues created
-- [x] AI debugging demonstration completed
-- [x] Main branch protection configured
-- [x] Final discussion question published and pinned
-- [x] Peer discussion response completed
-- [ ] All research tasks completed
-- [ ] All pull requests reviewed and merged
-- [ ] Research sources finalized
-- [ ] Presentation video recorded and uploaded
-- [ ] Two AI evaluations completed
-- [ ] Final reflection completed
-- [ ] Final project submitted
